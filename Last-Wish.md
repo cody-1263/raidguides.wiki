@@ -66,3 +66,5 @@ _by muggs_
 - simply repeat these steps as you advance forwards, then dunk Riven's heart in the bowl at the end (interact)
 - very important to describe route (vault, left or right?), the drop down, keep comms clear
 
+*cody's notes*  
+- Don't explain the route, it will not help them, guide them along the way. You can explain how to deal with the vault room in advance, though.
