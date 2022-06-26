@@ -20,6 +20,9 @@ _by muggs_
 - fill in the image on the wall by standing on the corresponding plates on the ground (swords are useful for blocking the damage inflicted by the plates)
 - repeat the above process (2 DPS phases, 1 puzzle) till done
 
+*cody's notes*  
+- No need to focus on enemy types or timer acceleration during damage phases. Just skip it.
+
 ### 1.3 Morgeth, the Spirekeeper
 
 - Objective: defeat Morgeth
