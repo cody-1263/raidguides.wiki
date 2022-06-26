@@ -34,6 +34,9 @@ _by muggs_
 - repeat process for 2nd left and right and with the new second cleanser
 - first-last picks up last orb in middle to start DPS
 
+*cody's notes*  
+- Don't put sherpees on first-last job, it does not engage with mechanics at all
+
 ### 1.4 The Vault:
 
 - Objective: unlock 3 sets of "locks" with 3 "sequences" to advance further
