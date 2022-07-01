@@ -15,6 +15,8 @@
 - You can't pick up any more cubes for two and half minutes after you did it once
 - I mean you totally can, but you will also die in the process
 
+- OVERLOAD champions
+
 ### 1.1. DIV puzzles after the first encounter
 
 - Do DIV puzzle number 2 right at the end of the first encounter
@@ -29,6 +31,8 @@
 - One Enlightened bullet is enough to destroy those shields
 - At some random point you'll get three Hydras, ask your runner to help you and try your best to survive and kill them all
 - As soon as all four confluxes have their Hydras defeated, we'll go in the middle and finish the encounter in a similar way
+
+- BARRIER CHAMPIONS initially on each conflux besides 1
 
 ### 3. Consecrated Mind
 
