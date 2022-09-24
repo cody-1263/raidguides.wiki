@@ -1,8 +1,22 @@
 ![VotD banner](https://cdn.discordapp.com/attachments/744263075364077679/969983726752792586/Frame_3.png)
 
 *by cody*
+*and muggs*
+### 0. The Payload Encounter
 
-### 2. The Caretaker encounter
+This is practically the exact same as the Preservation mission. Simply kill all the ads, collect the pools of knowledge, 3 stacks max. (Heightened, Brimming, Overflowing) and bring those stacks back to the payload. Continue this process and escort the payload till you get to the pyramid entrance. Don't forget the bonus chest and the 3 nodes you need to shoot on the way.
+
+### 1. The Obelisk Encounter
+
+The goal here is to first defend the Obelisks, then enter a specific symbol sequence on one of these Obelisks per round. With there being 3 obelisks, that splits this fight into 3 practically identical rounds. Begin by separating the team into 3 teams of 2, with 2 players per obelisk. While there are other strategies, for sherpas we have 1 dedicated defender per obelisk and 1 dedicated runner per obelisk. Said runner goes to whichever symbol they are told to go to by their defender, regardless of whether another runner is closer to the aforementioned symbol.
+
+To begin, shoot the crystal in the middle. Once the encounter is live, this crystal will also be used to open half the doors, while closing the other doors. Simply clear ads to begin with while keeping an eye on your totem (NOT the obelisk). For one of the teams, this totem will show either "Traveller" or "Pyramid" in the top slot, which will then need to be called out. This will tell everyone where to find the first of 3 Taken Knights per round, with Traveller corresponding to the right side, and Pyramid to the left side. After killing this Taken Knight, the totem that had their symbol first will now get another symbol in the second row, corresponding to one of the 9 rooms. This is where the dedicated runner for said obelisk has to go to. Upon getting inside the room (you may have to shoot the crystal in the middle to open the door), the 3rd slot on the totem will fill in with either the "Light" or "Darkness" symbol, which the defender will call out so that the runner knows which of the two scorn chieftains to kill. After killing the chieftain, he will leave behind one singular symbol. This will be used for the sequence we need to enter, so call it out and write it down in text chat.
+
+That describes one round for one of the obelisk teams. The other teams will be doing the exact same thing (with differing symbols), but staggered by one phase. So another team will get the first glyph on their totem when the first team has killed their knight, and the 3rd team will get their first symbol usually by the time the first team has already gone inside a room and killed their chieftain. In total, we will have killed 3 chieftains and noted down the symbols they left behind. These might be "Hive, Black Garden, Love" and as such, everyone will have to look at their obelisks (NOT totems this time) and see whether they have all 3 of these symbols. You MUST have all 3 symbols and these symbols will NOT be on the same side of the obelisk, each side will only have 1 of these sought-after symbols. Once found, call it out, and shoot the 3 symbols in question on the obelisk. This essentially enters the "passcode", meaning you won't have to enter it on that specific obelisk anymore and progresses the encounter.
+
+After entering the sequence, the encounter will refresh itself. You'll simply repeat the same process as in the previous encounter, although the glyphs you get and who goes to a room first may differ. Once you've entered the passcode once on each obelisk, the door leading forward will open. Loadout recommendations here include an unstoppable weapon or ability since champions will peridiocally spawn, and either Eager Edge swords or Rocket Launchers to be able to kill the Taken Knights quickly, as they may be hiding. When explaining, it is highly recommended to show the learner where these knights may spawn.
+
+### 2. The Caretaker Encounter
 
 The goal is to defeat caretaker, obviously. The fight consists of three nearly identical stages, each stage takes place on its own floor. Let's talk about mechanics first.
 
