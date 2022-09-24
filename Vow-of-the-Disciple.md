@@ -6,7 +6,7 @@
 
 This is practically the exact same as the Preservation mission. Simply kill all the ads, collect the pools of knowledge, 3 stacks max. (Heightened, Brimming, Overflowing) and bring those stacks back to the payload. Continue this process and escort the payload till you get to the pyramid entrance. Don't forget the bonus chest and the 3 nodes you need to shoot on the way.
 
-### 1. The Obelisk Encounter
+### 1. The Obelisk Encounter (Acquisition)
 
 The goal here is to first defend the Obelisks, then enter a specific symbol sequence on one of these Obelisks per round. With there being 3 obelisks, that splits this fight into 3 practically identical rounds. Begin by separating the team into 3 teams of 2, with 2 players per obelisk. While there are other strategies, for sherpas we have 1 dedicated defender per obelisk and 1 dedicated runner per obelisk. Said runner goes to whichever symbol they are told to go to by their defender, regardless of whether another runner is closer to the aforementioned symbol.
 
@@ -52,6 +52,23 @@ For other weapons, runners dont have any requirements since you will not be invo
 In terms of supers, hunters should go with Moebius Quiver to apply damage and debuff to the boss, and warlocks and titans can use pretty much whatever because you cant really thundercrush into the boss since you will be outside of the plate, and you can use nova bomb but be careful to not kill yourself and to not jump too high because you will, again, deal no damage. A Well of Radiance is pretty useful though to keep the team alive. 
 
 ![VotD banner](https://cdn.discordapp.com/attachments/744263075364077679/960132351961235486/Frame_6.png)
+
+### 3. The Relic Encounter (Exhibition)
+
+The goal of this encounter is to get to the end, it's essentially a race against the clock where we have to open 3 doors on the way to progress forwards. We will go about this encounter by killing all the adds and glyphkeepers first, and only then will we send 1 person back on each side to read, since this makes it less hectic. The main mechanic revolves around using the 3 relics to complete certain tasks. 
+
+#### The Laser Relic:
+Also known as the nut, it's introduced in the starter room, and its sole purpose is to kill the "Disciple's Hourglass", which is a shielded taken knight which grants you +45s of time after killing it. This relic can also be used for a bit of add clear during downtime since one can shoot with it.
+
+#### The Shield Relic:
+This second relic is introduced in the second room, is the shield and serves the exact same purpose as the relic in Atheon in VOG does. Throughout the encounter, you will build up stacks of Pervading Darkness, whereupon reaching 10 will kill you. The shield bearer can use their block button to cleanse players of this effect if they are within the range of the block bubble. This relic shouldn't be used for any real add clear since it is melee only. It's also important that the shield bearer makes both their location and intent to cleanse known to prevent any deaths from stacks hitting or players shooting rockets again the bubble.
+
+#### The Taken Relic:
+The third and final relic is introduced in the third room, and it is the taken relic. Its job is to destroy/cleanse taken "anchors" on the ground which cause adds to be immune. This relic functions very similarly to the Taken Essence from Morgeth in that sense. A player with this relic will walk up to the "anchor", stand next to it and press grenade to cleanse it. This relic can also be used for a bit of add clear during downtime since one can shoot with it.
+
+The flow of each room goes a little like so: Players will pick up their relics, and the entire fireteam will spread into the room to clear adds. There will be 2 sets of 2 glyphkeepers, with each set having one Taken Phalanx and one Scorn Chieftain. Upon killing these two, two things will happen: Each will leave behind a set of 3 glyphs, with any players holding a relic being able to see the ones from the Taken and any players not holding a relic being able to see the ones from the Scorn glyphkeepers. Furthermore, a Disciple's Hourglass will spawn at a pre-determined point in the room, allowing the team to extend their timer. Simply carry on moving forwards clearing adds as you do, and once all glyphkeepers and the 2nd Disciple's Hourglass are dead, send one relic-bearer and one regular player back on their respective side to check the glyphs left behind. The idea is to find the single matching symbol from each stack. F.ex 1st taken might be love, black garden, hive, and 1st scorn might be pyramid, light, love. Thus the first matching symbol is love. For the 2nd set it might be witness, witch queen, tower for the taken side, and stop, drink, witness for scorn, making the second matching symbol witness. This means that at the end of the room you'll shoot the love and witness symbols in order to progress further.
+
+An extra spanner in the works comes with the taken anchors in rooms 3 and 4. The taken runner will clear the first anchor, and if it was to the left, then the next one will be on the right side, meaning the taken runner is always going in a zig-zag pattern. This is undoubtedly the hardest job since it requires a high level of survivability and movement skill and sometimes has the taken runner going alone. In the small rooms between the main encounter rooms, relic-players can deposit their relics to allow others to pick these up. Swapping weapon or dying while carrying a relic drops it/respawns back in the swap room, so this should be avoided at all costs since this is how most wipes tend to occur. Simply work your way through all the rooms to reach the final door. Overloads will spawn towards the edge of the map, however they can be ignored unless they are causing trouble for your team.
 
 ### 4. The Rhulk Encounter
 
