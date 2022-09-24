@@ -2,8 +2,8 @@
 
 ### Part 1
 
-**Room A** - riven first, capt second:  
-stun riven by either baiting her tentacle and shooting it or by shooting her glowing red mouth between the fire attacks. once she has been stunned, she'll open her flaps and reveal her 10 eyes, 2 of which will be glowing. write this down.
+**Room A** - Riven first, Captain second:  
+Stun riven by either baiting her tentacle and shooting it or by shooting her glowing red mouth between the fire attacks. once she has been stunned, she'll open her flaps and reveal her 10 eyes, 2 of which will be glowing. write this down.
 
 **Room B** - capt first, riven second:  
 clear out all the ads, but wait to kill the captain until you have the eyes callout. riven will appear shortly, so prepare to DPS her mouth until it closes, which is when you shoot the 2 eyes that were called out. 
