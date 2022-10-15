@@ -8,16 +8,19 @@
 
 - Objective: destroy 6 fuses
 - 3-3 split light and dark side, decide on an operator, a scanner for each side, and a backup operator
+- touring the encounter and showing the datapads both from the basement and through the windows is a good idea
 - hacker vandal with scanner augment always appears on dark side, use the augment to see which 2 pads are glowing, then pass to light side via the terminal
 - pads are numbered 1-5 from the stairs to the basement, 4 is on the pillar, 5 on the wall
 - the operator is in the basement and shoots the pads that were called out, once all 4 are shot, DPS phase begins
 - make sure to pass operator augment up first to the backup operator, and then send scanner augment down so the downstairs player can call out which mini fuses are glowing, which then need to be damaged by the players upstairs
 - in case of a 2-phase, the backup operator lets out the downstairs player and takes their role, the rest of the time does the same as before. make sure to stand right up against the door as a downstairs player when you're being let out.
+- overload captains and servitors that disable the terminals are priority targets
 
 ### 2. Clarity Control/Atraks-1, Fallen Exo:
 
 - Objective: defeat Atraks-1, Fallen Exo
 - 3 players will be upstairs, 3 players downstairs, with a dedicated scanner for each floor, and the operator will be upstairs
+- for the explanation, start encounter and show upstairs section. maybe split into general flow of the encounter + scanner, then break for questions, then go to operator and dealing with post-dps replications
 - beginning clearing all the adds, operator vandal spawns downstairs which the operator needs to grab before going upstairs, make sure to leave 1 servitor alive
 - killing the last servitor initiates the Extinction Protocol, the first phase takes place upstairs where the scanner will call out which copy is glowing yellow, and then the 3 players damage it together, making sure to pick up the replication afterwards and making sure to send the scanner augment downstairs via the terminal
 - downstairs does the same thing, sending their person with replication up via the lifts, sending scanner back upstairs via the terminal
