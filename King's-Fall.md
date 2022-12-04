@@ -1,6 +1,6 @@
 ![](https://cdn.discordapp.com/attachments/989919632297193564/1014819891481682001/unknown.png)
 
-*by cody*
+*by cody and muggs*
 
 ### 0. Orbs
 
