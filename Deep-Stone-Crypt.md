@@ -6,15 +6,23 @@
 
 ### 1. Crypt Security:
 
-- Objective: destroy 6 fuses
-- 3-3 split light and dark side, decide on an operator, a scanner for each side, and a backup operator
-- touring the encounter and showing the datapads both from the basement and through the windows is a good idea
-- hacker vandal with scanner augment always appears on dark side, use the augment to see which 2 pads are glowing, then pass to light side via the terminal
-- pads are numbered 1-5 from the stairs to the basement, 4 is on the pillar, 5 on the wall
-- the operator is in the basement and shoots the pads that were called out, once all 4 are shot, DPS phase begins
-- make sure to pass operator augment up first to the backup operator, and then send scanner augment down so the downstairs player can call out which mini fuses are glowing, which then need to be damaged by the players upstairs
-- in case of a 2-phase, the backup operator lets out the downstairs player and takes their role, the rest of the time does the same as before. make sure to stand right up against the door as a downstairs player when you're being let out.
-- overload captains and servitors that disable the terminals are priority targets
+_Summary: "We need to find 2 glowing datapads on each side, shoot them, then destroy the 6 fuses in the correct order to progress further."_
+
+Objective/Summary -> Sightseeing -> Quick Rundown -> In Detail -> Difficulties/Wipe Mechanics -> Combat -> Loadouts
+
+1. **Objective:** find 2 glowing datapads on each side, shoot them, then destroy the 6 fuses in the correct order to progress further
+
+2. **Sightseeing:** light/dark side, 3 fuses on each side, 1 terminal per zone, datapads (1-5) from both scanner and operator POV, how to orient yourself as either scanner or operator (stairs), show mini-fuses downstairs
+
+3. **Quick Rundown:** Scanner begins on dark side and finds 2 datapads, passes to light side, they also find 2, the operator shoots those 4 downstairs, DPS begins and augments are swapped around, scanner calls out the glowing mini-fuse and upstairs players do DPS.
+
+4. **In Detail:** Scanner Augment spawns on a Vandal on dark side. Once both dark side datapads are called out, operator goes downstairs and scanner is passed via terminal to light side. Dark side calls out their 2 glowing pads, operator shoots all the called out datapads. "Security shielding lowers, revealing a weakness.." + audio cue = time to send operator augment up, and scanner augment down (backup operator). Downstairs, now the scanner, calls out which mini-fuses are glowing, and upstairs players damage the respective ones. If no 1-phase, downstairs puts scanner in terminal, scanning begins again. Backup operator lets downstairs player out and does the same job.
+
+5. **Difficulties/Wipe Mechanics:** Servitors "A Sentinel is blocking the augmentation terminals.." block augment transfer. Staying downstairs too long. Shooting the wrong datapad. Shooting the wrong fuses.
+
+6. **Combat:** Pretty average add-density, mainly Dregs, Shanks, Wretches, Marauders downstairs. Overload champs once per side per phase. Yellow-bar Captains and Servitors.
+
+7. **Loadouts:** <link here>
 
 ### 2. Clarity Control/Atraks-1, Fallen Exo:
 
