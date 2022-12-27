@@ -22,7 +22,7 @@ _Summary:_ "We have to defend 3 obelisks, while gathering specific symbols from 
 
 6. **Combat:** Mainly close-range engagements, with only occasional long-range ones. Adds consist mainly of redbar stalkers and wraiths, with a pair of orangebar lurkers spawning occasionally. They can cause significant damage to the obelisks and are thus a priority target. 2 Unstoppable Abonimations spawn per round. The Knights are orangebars and often far away. The chieftains in the room have solar shields and are yellowbars. Screebs also spawn inside the rooms. 
 
-7. **Loadouts:**
+7. **Loadouts:** https://cody-1263.github.io/raidguides/votd#chapter-acquisition
 
 ### 2. Collection (Caretaker):
 
@@ -51,7 +51,7 @@ Once the runners have cleared the obelisk, everyone will group up near the plate
 
 6. **Combat:** Low add density, with mainly medium length engagements. Primarily taken psions, orangebar taken vandals and orangebar lurkers. The lurkers are mechanically relevant, so they are a priority target. darkness darts are generally harmless but can do a lot of damage and give a player stacks of pervading darkness if several hone in on one person. wizards in the rooms are practically unkillable but hurt a fair bit. shadow thrall inside the rooms.
 
-7. **Loadouts:**
+7. **Loadouts:** https://cody-1263.github.io/raidguides/votd#chapter-collection
 
 ![VotD banner](https://cdn.discordapp.com/attachments/744263075364077679/960132351961235486/Frame_6.png)
 
@@ -82,7 +82,7 @@ The flow of each room goes a little like so: Players will pick up their relics, 
 
 6. Combat: High add-density, mainly close and medium range engagements. Overload Champions are present. Most enemies are simple redbars, the mechanically relevant glyphkeepers are yellowbars. 
 
-7. Loadouts: <link here>
+7. Loadouts: https://cody-1263.github.io/raidguides/votd#chapter-exhibition
 
 ### 4. Dominion (Rhulk)
 
@@ -102,7 +102,7 @@ Summary: "We need to defeat glyphkeepers to find a particular glyph, then collec
 
 6. Combat: Mainly close range engagements, mainly with redbar taken enemies. The glyphkeepers are yellowbars, and occasionally a yellowbar scorn abomination spawns in the middle of the main arena. Shadow thrall spawn in the boss arena, which allow for elemental well creations and such.
 
-7. Loadouts: <link here>
+7. Loadouts: https://cody-1263.github.io/raidguides/votd#chapter-dominion
 
 ### 5. Bonus Chests:
 
