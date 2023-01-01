@@ -86,13 +86,11 @@ The flow of each room goes a little like so: Players will pick up their relics, 
 
 ### 4. Dominion (Rhulk)
 
-Objective/Summary -> Sightseeing -> Quick Rundown -> In Detail -> Difficulties/Wipe Mechanics -> Combat -> Loadouts
-
 Summary: "We need to defeat glyphkeepers to find a particular glyph, then collect, charge and dunk 6 buffs on pillars with the corresponding glyph. We then move to the boss arena, where we collect, charge and dunk 4 buffs on their respective pillars to unlock damage phase on the boss."
 
 1. Objective: Defeat Rhulk, Disciple of the Witness.
 
-2. Sightseeing: it possible to show all 6 pillars, along with the central plate, and roughly outline the locations of the crystal. 
+2. Sightseeing: it is possible to show all 6 pillars, along with the central plate, and roughly outline the locations of the crystal. 
 
 3. Quick Rundown: Set an order and assign the 2 dunkers, the giver and the helper. The main mechanic to understand is that of splitting the buff, where the giver shoots the main crystal to obtain the uncharged buff, then stands on the plate to spawn the 2 side crystals, which are shot by dunker 1 and helper to obtain an uncharged buff while giver loses theirs, then helper steps on the plate to spawn 2 more crystals which are shot by dunker 2 and giver to obtain the uncharged buff while helper loses theirs. Glyphkeepers are killed and the matching glyph is identified, with a non-buffed player calling out the 2 pillars with the corresponding glyphs, which is where the dunkers will deposit after having charged their buffs in the boss' beam attack. Immediately after dunking, the splitting process begins again, so dunker 1 will have to look up shoot their crystal almost right away after dunking. This is repeated till 6 buffs are dunked. In the top arena, simply shoot his glaive to get the buff and then charge the buff, other players call out the symbol they see, and the player with the buff dunks on the corresponding pillar. Do this 4 times to reveal his 4 crit spots, which after they've been shot unlock the damage phase.
 
