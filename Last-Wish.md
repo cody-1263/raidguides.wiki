@@ -111,3 +111,19 @@ Summary: "We are essentially performing a relay race, wherein one player is alwa
 
 7. **Loadouts:** link
 
+### Bonus Content:
+
+**First Bonus chest:** located after clearing Kalli. On the 2nd pillar of the bridge, drop down on the right side to a ledge in the rock foundations. The chest will be there, and a portal will open teleporting players back up.
+
+**Second Bonus chest:** located after clearing Shuro Chi. After dropping down the tower, climbing the tree and reaching the new loadzone, instead of following the path towards the Morgeth, head further left and platform up the side, where the chest will be up on a ledge by a tree.
+
+**Bonus Goodies:**
+- There is an OOB right at the beginning of the raid, right in the doorway.
+- The wishwall.
+- There is a corrupted egg located in the Kalli encounter, in a cave in the ceiling roughly between the 2nd and 3rd plates of the front third.
+- There is a wish plate and some cats located in a cave just before Shuro Chi.
+- There is a corrupted egg located in the Morgeth encounter, high up on the right side cliffside.
+- There is a corrupted egg located after the Morgeth encounter, down in a crevice on the left side before entering the Awoken watchtower.
+- There is also another chest located in the same area, but on the right side up on a small rocky formation. This chest can only be unlocked with a "Glittering Key" and will reward the legendary ship "Ermine TAC-717" required for the collections seal.
+- There is a corrupted egg located in the vault encounter, on top of the gazebo at stairs. There is a hole in the ceiling outlined with crystals, the egg is at the end of it.
+- There is another wish plate on top of the gazebo where Riven's heart is dunked at the end of Queenswalk.
