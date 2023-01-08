@@ -61,26 +61,23 @@ Objective/Summary -> Sightseeing -> Quick Rundown -> In Detail -> Difficulties/W
 
 7. **Loadouts:** link
 
-### 3.1. DIV puzzles after the third encounter
+### 3.1. Divinity puzzles after the third encounter
 
 - Puzzle 4 and Puzzle 5 are in the same area in the middle
 - Puzzle 6 and Puzzle 7 are behind a waterfall
 
-### 4. Sanctified Mind
+### 4. Sanctified Mind:
 
-- Teams: Gambit 1, Gambit 2, Builders, two players each
-- We'll have a blue conflux somewhere on the left side and an orange conflux on the right side
-- The objective is to fill them both with 30 motes each, which will allow us to begin a DPS phase
-- The boss has red crit spots, on left and right. You can destroy them to open a portal to the corresponding island with enemies and motes
-- We begin from the left side
-- Gambit 1 enters, kill every single enemy and collect every single mote, they will be marked on you mini map. As soon as you don't have enemies or mote markers on you radar, ask other players to PULL you back
-- Those players will shoot that same crit spot and will pull Gambit 1 back
-- Additionally, it will also open a portal on that island again. Gambit 2 should jump in and do the same: kill everyone, collect every mote, ask other to PULL
-- Those motes you deposit in the left conflux, which gives you Enlightened again. With it, focus on removing white shields from enemies, and other players will finish them.
-- Repeat the same process on the right side to fill the right orange conflux
-- Builder team: each time a portal opens, the boss will remove one piece of the middle platform we are standing on
-- Each piece have a corresponding cross. Tether from any working conflux to that cross to build that piece back
-- SHERPA NOTE: Don't bother with 3-player builds at all, focus on easy 2-player builds
-- Builder team should only call out "Building left/ Building right", and other players must stay away from that side to avoid fucking up their tether strings
-- When both confluxes will be filled, defeat an Angelic Hydra, tether from the blue/orange conflux to the glowing cross in the middle, depending on the color of that cross
-- DPS in its crit spot, OR div puzzle below the boss
+1. **Objective/Summary:** "We need to collect 30 motes of 2 different types and bank them, while rebuilding platforms until we can tether the boss and damage him."
+
+2. **Sightseeing:** It is possible to show where the blue and orange islands are, where the confluxes can spawn, where the tether crosses are, and where the cyclopses spawn.
+
+3. **Quick Rundown:** Split into 3 teams of 2; Gambit 1, Gambit 2 and Builders. The 2 gambit teams will go on through the blue portal first and collect 30 motes total (15x2) and bank them at the blue conflux in order to lock it against vex sacrifices. After that, they will do the same with the orange portal and bank them at the orange conflux to lock that and proceed to DPS. The blue portal is opened by shooting the boss' leg crit, and the orange one by shooting his shoulder crit, and if players are already on an island, it will teleport them back to the rally flag. Every time a crit is shot, he destroys one platform, and the builders can tether from a conflux to a tether cross to rebuild it. When players bank motes, they get the Enlightened buff (45s) which lets them destroy the white shields on adds. Once both confluxes are locked, the boss chooses one conflux at random, which players then tether from to the boss to essentially stun him to then do DPS.
+
+4. **In Detail:** This is one of many possible strategies, but it allows an element of safety due to being able to lock one conflux, which prevents vex from being able to sacrifice there. With the beginning of every phase and just before players tether for boss DPS, an angelic spawns which disables the tether box on all confluxes. With every crit spot shot, the boss destroys one platform, but also spawns 1 cyclops on the respective side he was shot on. The shields can once again be broken with 1 shot. Players are only able to carry max 10 motes, and cannot mix different types of motes. If goblins spawn on an island, there will 15 motes available, if harpies spawn, there will be 18 available. If 3 phases have been completed the boss also begins to spawn an overload minotaur on each island. Builders should very clearly call out when they are building, focus mainly on platforms that only require a 2-person tether to restore, and try to only build when there are no adds. Ideally all players should build platforms in the brief downtime after DPS ends and before the next angelic spawns.
+
+5. **Difficulties/Wipe Mechanics:** Players missing their turn to jump into a portal messes up the rotation a lot. Motes dropping off the map requiring a 3rd entry on each side. Players dying with motes on them before banking. Players taking too long to clear out their island causing the enlightened buff for the home players to expire. When platforms disappear or are rebuilt, players should stay clear. Failing to tether to the boss in time before DPS causes a wipe, or failing to fill the conflux does the same. Pulling players back too early also messes up rotations.
+
+6. **Combat:** all ranges, with almost exclusively redbars, apart from the yellowbar angelic. Stasis Turrets and Arc Souls can cause the boss to glitch out, do not use them.
+
+7. **Loadouts:** link
