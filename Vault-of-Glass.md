@@ -1,21 +1,22 @@
 ### Entrance
 
-- cap plates to start spire building
-- only minotaurs uncap the plate
-- destroy cyclopses, defend plates till spire is complete
+- capture plates to start building the spire
+- only minotaurs can "uncapture" the plate
+- destroy cyclopses, defend plates till spire is complete and door opens
 
 ### 1. Confluxes
 
-- defend your conflux, kill all the ads
-- multiple waves, overloads, wyverns
-- fanatics marked for negation, cleanse pool in middle
+- 3 confluxes, 1 per side, defend your conflux, kill all the adds and stop them from sacking
+- multiple waves, confluxes appear and disappear, in last wave all 3 are present, overload minotaurs, yellowbar wyverns
+- fanatic's pool gives "marked for negation" debuff, cleanse pool in the middle
 
 ### 2. Oracles
 
 - destroy each wave in correct order
-- order is shown twice, then 3rd time all appear at once and you need to shoot them
-- callouts, locations
-- cleanse together if failed
+- order is shown twice, then all the oracles of that sequence appear at once and need to be shot in order
+- callouts and locations (hiddens, left 1-3, right 1-3, middle)
+- cleanse together if you get the order wrong
+- clear adds if your oracle isnt up, snipers on far islands
 
 ### 3. Templar
 
@@ -30,17 +31,17 @@
 
 ### 4. Gatekeepers
 
-- defending confluxes and plates
-- mars and venus portals and respective plates, overloads
-- praetorian, relic and running order
-- throne room conflux
+- defend confluxes and plates
+- mars and venus portals with their respective plates, overloads try to capture them
+- praetorian alternates back and forth, relic and running order decided by where praetorian spawns first
+- gatekeeper spawning every now and then in throne room, final conflux in throne room
 
 ### 5. Atheon
 
 - defeat boss 
-- teleport, call out side, run to back of room
-- callouts, shooting oracles, relic cleanse
-- plate cap, return, DPS, detainment 
+- teleports 3 people randomly, call out mars/venus, run to back of room and turn around
+- throne room calls out (far/close, left/middle/right), teleported players shoot oracles, relic cleanses them (block)
+- plate capture in throne room to activate portal, oracle shooters return, DPS for 30s with quick ability cooldowns, detainment mechanic
 
 
 ### Vault of Glass - Collectible Checklist
