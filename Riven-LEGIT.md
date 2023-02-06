@@ -1,4 +1,4 @@
-(muggs' scuffed quick guide)
+(muggs' slightly less scuffed quick guide because he rewrote it)
 
 ### Part 1
 
